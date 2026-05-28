@@ -1,0 +1,40 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-tokens:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: jq parse every tokens/*.json
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          fail=0
+          count=0
+          for f in tokens/*.json; do
+            count=$((count + 1))
+            if ! jq empty "$f" 2>err.log; then
+              echo "::error file=${f}::invalid JSON"
+              cat err.log
+              fail=1
+            fi
+          done
+          if [ "$count" -eq 0 ]; then
+            echo "::warning::no tokens/*.json files found"
+          fi
+          echo "validated ${count} token file(s)"
+          exit $fail

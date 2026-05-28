@@ -36,8 +36,8 @@ to the existing Lux research-paper aesthetic. See `tokens/colors.json`.
 1. **W3A is the alliance**; Members appear with their own attribution
    in Member-listing surfaces. No Member's brand displaces W3A in
    alliance-surface chrome.
-2. **No Counterparty references**: zero Liquidity /  /
-    leakage in any W3A surface copy.
+2. **No Counterparty references**: zero cross-brand contamination in
+   any W3A surface copy.
 3. **Member-attribution in product copy** is permitted where factually
    warranted (e.g., `Built on the open-source Lux Network substrate.`
    as footer attribution on a Member-product page).
