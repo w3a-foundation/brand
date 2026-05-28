@@ -1,0 +1,12 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "w3a": {
+    "black":     { "$value": "#000000", "$type": "color" },
+    "white":     { "$value": "#FFFFFF", "$type": "color" },
+    "grey-90":   { "$value": "#1A1A1A", "$type": "color" },
+    "grey-60":   { "$value": "#666666", "$type": "color" },
+    "grey-30":   { "$value": "#B3B3B3", "$type": "color" },
+    "grey-15":   { "$value": "#D9D9D9", "$type": "color" },
+    "accent":    { "$value": "#0B2545", "$type": "color" }
+  }
+}

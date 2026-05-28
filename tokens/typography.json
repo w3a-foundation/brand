@@ -1,0 +1,19 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "w3a": {
+    "font": {
+      "serif": { "$value": "EB Garamond, Garamond, Georgia, serif", "$type": "fontFamily" },
+      "sans":  { "$value": "Jost, Inter, system-ui, sans-serif", "$type": "fontFamily" },
+      "mono":  { "$value": "JetBrains Mono, ui-monospace, Menlo, monospace", "$type": "fontFamily" }
+    },
+    "scale": {
+      "display": { "$value": "42pt", "$type": "dimension" },
+      "h1":      { "$value": "28pt", "$type": "dimension" },
+      "h2":      { "$value": "20pt", "$type": "dimension" },
+      "h3":      { "$value": "16pt", "$type": "dimension" },
+      "body":    { "$value": "11pt", "$type": "dimension" },
+      "small":   { "$value": "9pt",  "$type": "dimension" },
+      "caption": { "$value": "8pt",  "$type": "dimension" }
+    }
+  }
+}
